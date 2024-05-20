@@ -65,3 +65,43 @@ The Gallery
 
 ### Crystal Clear
 <img align="center" width="100%" src="https://raw.githubusercontent.com/darkeddie/screenshots/main/gallery/waybar/Crystal Clear.png" />
+
+## Layouts
+- All layouts shown with [Wallust]Chroma Tally style
+- All Top/Bottom and Left/Right layouts are the same
+
+### Camellia
+<img align="center" width="50%" src="https://raw.githubusercontent.com/darkeddie/screenshots/main/gallery/waybar/Camellia.png" />
+
+### Chrysanthemum
+<img align="center" width="50%" src="https://raw.githubusercontent.com/darkeddie/screenshots/main/gallery/waybar/Chrysanthemum.png" />
+
+### Default
+<img align="center" width="50%" src="https://raw.githubusercontent.com/darkeddie/screenshots/main/gallery/waybar/Default.png" />
+
+### Default_v2
+<img align="center" width="50%" src="https://raw.githubusercontent.com/darkeddie/screenshots/main/gallery/waybar/Defauly_v2.png" />
+
+### Gardinea
+<img align="center" width="50%" src="https://raw.githubusercontent.com/darkeddie/screenshots/main/gallery/waybar/Gardinea.png" />
+
+### NorthWest/NorthEast/SouthWest/SouthEast
+<img align="center" width="50%" src="https://raw.githubusercontent.com/darkeddie/screenshots/main/gallery/waybar/NorthWest.png" />
+
+### Minimal - Long
+<img align="center" width="50%" src="https://raw.githubusercontent.com/darkeddie/screenshots/main/gallery/waybar/Minimal - Long.png" />
+
+### Minimal - Short
+<img align="center" width="50%" src="https://raw.githubusercontent.com/darkeddie/screenshots/main/gallery/waybar/Minimal - Short.png" />
+
+### Peony
+<img align="center" width="50%" src="https://raw.githubusercontent.com/darkeddie/screenshots/main/gallery/waybar/Peony.png" />
+
+### Sleek
+<img align="center" width="50%" src="https://raw.githubusercontent.com/darkeddie/screenshots/main/gallery/waybar/Sleek.png" />
+
+### WestWing/EastWing
+<img align="center" width="50%" src="https://raw.githubusercontent.com/darkeddie/screenshots/main/gallery/waybar/WestWing.png" />
+
+### SummitSplit
+<img align="center" width="50%" src="https://raw.githubusercontent.com/darkeddie/screenshots/main/gallery/waybar/SummitSplit.png" />
