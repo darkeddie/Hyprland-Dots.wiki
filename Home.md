@@ -80,7 +80,7 @@ The Gallery
 <img align="center" width="50%" src="https://raw.githubusercontent.com/darkeddie/screenshots/main/gallery/waybar/Default.png" />
 
 ### Default_v2
-<img align="center" width="50%" src="https://raw.githubusercontent.com/darkeddie/screenshots/main/gallery/waybar/Defauly_v2.png" />
+<img align="center" width="50%" src="https://raw.githubusercontent.com/darkeddie/screenshots/main/gallery/waybar/Default_v2.png" />
 
 ### Gardinea
 <img align="center" width="50%" src="https://raw.githubusercontent.com/darkeddie/screenshots/main/gallery/waybar/Gardinea.png" />
